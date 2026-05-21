@@ -1,65 +1,261 @@
-import Image from "next/image";
-
 export default function Home() {
+  const filmes = [
+    {
+      titulo: 'VELOZES E FURIOSOS 5: OPERAÇÃO RIO',
+      genero: 'Ação/Crime',
+      ano: '2011',
+      nota: '9.2',
+      imagem: '/fastfive.png',
+    },
+
+    {
+      titulo: 'HARRY POTTER E O PRISIONEIRO DE AZKABAN',
+      genero: 'Aventura/Fantasia',
+      ano: '2004',
+      nota: '9.4',
+      imagem: '/harrypotter.jpg',
+    },
+
+    {
+      titulo: 'CAPITÃO AMÉRICA: GUERRA CIVIL',
+      genero: 'Ação/Aventura',
+      ano: '2016',
+      nota: '9.5',
+      imagem: '/civilwar.webp',
+    },
+
+    {
+      titulo: 'MAMMA MIA!',
+      genero: 'Musical/Comédia',
+      ano: '2008',
+      nota: '9.1',
+      imagem: '/mammamia1.webp',
+    },
+
+    {
+      titulo: 'GUERRA MUNDIAL Z',
+      genero: 'Terror/Ação',
+      ano: '2013',
+      nota: '9.2',
+      imagem: '/guerramundial.jpg',
+    },
+
+    {
+      titulo: 'JOGOS VORAZES - EM CHAMAS',
+      genero: 'Ação/Ficção científica',
+      ano: '2013',
+      nota: '9.5',
+      imagem: '/jogosvorazes.jpg',
+    },
+
+    {
+      titulo: 'MAZE RUNNER: CORRER OU MORRER',
+      genero: 'Ficção científica/Ação',
+      ano: '2014',
+      nota: '9.4',
+      imagem: '/mazerun.jpg',
+    },
+
+    {
+      titulo: 'PÂNICO',
+      genero: 'Terror/Mistério',
+      ano: '1996',
+      nota: '9.2',
+      imagem: '/scream.png',
+    },
+
+    {
+      titulo: 'AS BRANQUELAS',
+      genero: 'Comédia/Crime',
+      ano: '2004',
+      nota: '9.4',
+      imagem: '/branquelas.avif',
+    },
+  ];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+    <main
+      style={{
+        backgroundColor: '#000',
+        minHeight: '100vh',
+        color: 'white',
+        fontFamily: 'Arial',
+        padding: '20px 40px',
+      }}
+    >
+      <nav
+        style={{
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          borderBottom: '1px solid #333',
+          paddingBottom: '15px',
+        }}
+      >
+        <h2 style={{ color: 'white' }}>🎬 CINEMAX</h2>
+
+        <div
+          style={{
+            display: 'flex',
+            gap: '25px',
+          }}
+        >
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#"
+            style={{
+              color: 'white',
+              textDecoration: 'none',
+            }}
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+            Home
+          </a>
+
+          <a
+            href="#"
+            style={{
+              color: 'white',
+              textDecoration: 'none',
+            }}
+          >
+            Filmes
+          </a>
+
+          <a
+            href="#"
+            style={{
+              color: 'white',
+              textDecoration: 'none',
+            }}
+          >
+            Top10
+          </a>
+
+          <a
+            href="#"
+            style={{
+              color: 'red',
+              textDecoration: 'none',
+            }}
+          >
+            Favoritos
+          </a>
+
+          <a
+            href="/Sobre"
+            style={{
+              color: 'white',
+              textDecoration: 'none',
+            }}
+          >
+            Sobre
+          </a>
+        </div>
+      </nav>
+
+      {/* TÍTULO */}
+      <section
+        style={{
+          marginTop: '50px',
+          marginBottom: '40px',
+        }}
+      >
+        <h1
+          style={{
+            fontSize: '55px',
+            marginBottom: '10px',
+          }}
+        >
+          ❤️ MEUS FAVORITOS
+        </h1>
+
+        <p
+          style={{
+            color: 'gray',
+            fontSize: '18px',
+          }}
+        >
+          9 filmes salvos
+        </p>
+      </section>
+
+      <section
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(3, 1fr)',
+          gap: '50px',
+        }}
+      >
+        {filmes.map((filme, index) => (
+          <div key={index}>
+            <img
+              src={filme.imagem}
+              alt={filme.titulo}
+              style={{
+                width: '100%',
+                height: '220px',
+                objectFit: 'cover',
+                borderRadius: '6px',
+              }}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+
+            <h2
+              style={{
+                marginTop: '18px',
+                fontSize: '30px',
+                fontWeight: 'bold',
+                textTransform: 'uppercase',
+              }}
+            >
+              {filme.titulo}
+            </h2>
+
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                marginTop: '12px',
+                fontSize: '14px',
+                color: 'gray',
+              }}
+            >
+              <span>{filme.genero}</span>
+
+              <span>{filme.ano}</span>
+
+              <span
+                style={{
+                  color: 'red',
+                  fontWeight: 'bold',
+                }}
+              >
+                ⭐ {filme.nota}
+              </span>
+            </div>
+          </div>
+        ))}
+      </section>
+
+      {/* FOOTER */}
+      <footer
+        style={{
+          marginTop: '70px',
+          borderTop: '1px solid #333',
+          paddingTop: '20px',
+          display: 'flex',
+          justifyContent: 'space-between',
+        }}
+      >
+        <h3>CINEMAX</h3>
+
+        <p
+          style={{
+            color: 'gray',
+          }}
+        >
+          © 2026 CineMax. Todos os direitos reservados.
+        </p>
+      </footer>
+    </main>
   );
 }
+
